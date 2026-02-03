@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Umaid Rind Luxury Motors</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">UMAID RIND<span> MOTORS</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="inventory.html" class="active">Inventory</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Exclusive Collection</h1>
+    </section>
+
+    <section class="inventory-section section-padding">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sedan">Sedans</button>
+                <button class="filter-btn" data-filter="suv">SUVs</button>
+                <button class="filter-btn" data-filter="sports">Sports</button>
+            </div>
+
+            <div class="inventory-grid">
+                <!-- Car 1 -->
+                <div class="car-card" data-category="sports">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=600" alt="Porsche 911">
+                    <div class="car-info">
+                        <h3>Porsche 911 Carrera</h3>
+                        <p class="price">PKR 85,000,000</p>
+                        <a href="contact.html" class="btn-card">Inquire</a>
+                    </div>
+                </div>
+                <!-- Car 2 -->
+                <div class="car-card" data-category="suv">
+                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" alt="Range Rover">
+                    <div class="car-info">
+                        <h3>Range Rover Vogue</h3>
+                        <p class="price">PKR 72,000,000</p>
+                        <a href="contact.html" class="btn-card">Inquire</a>
+                    </div>
+                </div>
+                <!-- Car 3 -->
+                <div class="car-card" data-category="sedan">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=600" alt="Mercedes S-Class">
+                    <div class="car-info">
+                        <h3>Mercedes S-Class</h3>
+                        <p class="price">PKR 65,000,000</p>
+                        <a href="contact.html" class="btn-card">Inquire</a>
+                    </div>
+                </div>
+                <!-- Car 4 -->
+                <div class="car-card" data-category="sports">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=600" alt="BMW M4">
+                    <div class="car-info">
+                        <h3>BMW M4 Competition</h3>
+                        <p class="price">PKR 48,000,000</p>
+                        <a href="contact.html" class="btn-card">Inquire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
